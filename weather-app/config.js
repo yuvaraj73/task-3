@@ -1,1 +1,1 @@
-const API_KEY = "9d290c82bed72ca2cac605db95a576d7";
+const API_KEY = "YOUR_API_KEY_HERE"; //use open weatherapi
