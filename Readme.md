@@ -113,7 +113,7 @@ DevLaunch-Hub/
 
 ## 🌐 Live Demo
 
-https://devlanch-app.netlify.app
+https://devlaunch-wb.netlify.app
 
 
 ## 🎯 Modules
